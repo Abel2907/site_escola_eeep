@@ -1,0 +1,202 @@
+:root{
+    --cor_primeira:#244c3b;
+    --cor_primaria_escura:#1f2c27;
+    --cor_clara_primaria:#83928b;
+    --cor_segundario:#f18638;
+    --cor_clara_segundario:#e7ac7f;
+    --cor_fundo:#ded0bf;
+}
+
+body{
+    font-family: 'roboto', sans-serif;
+}
+main > section {
+    padding-top:5rem ;
+    padding-bottom: 5rem;
+}
+.row {
+    margin: 0;
+}
+header, .navbar{
+    background-color: var(--cor_primeira);
+}
+#idLogo{
+    padding: 0.5rem;
+    border: 1rem;
+}
+.navbar-toggler{
+    padding: 1rem;
+    border: 1rem;
+}
+.nav-link-navbar{
+    color: var(--cor_fundo);
+}
+.video-hero{
+    position: relative;
+    overflow: hidden;
+}
+.video-bg{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    height: auto;
+    width: auto;
+    z-index: 0;
+    transform: translate(-50%, -50%)rotate(270deg);
+    object-fit: cover;
+    opacity: 0.5;
+}
+.video-overlay{
+    position: absolute;
+    background: rgb(0, 0, 0, 0.5);
+    top:0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+.video-hero .container{
+    z-index: 2;
+}
+#curso-tab{
+    scrollbar-width: none;
+}
+.img-padronizado-curso{
+    min-width:19rem ;
+    height: auto;
+}
+.btn-sobre{
+    background-color: white;
+    color: var(--cor_primeira);
+    border:solid;
+}
+.btn-sobre:hover{
+    color: var(--cor_segundario);
+}
+.btn-sobre:hover:not(.active) {
+    color: var(--cor_segundario);
+    background-color: #f8f9fa;
+}
+.btn-sobre.active{
+    background-color: var(--cor_segundario)!important;
+    color: white !important
+}
+.btn-sobre:focus {
+    box-shadow: none !important;
+}
+#id-meu-curso{
+    transition: all 0.4s ease-out;
+    opacity: 1;
+    transform: translateY(0);
+    will-change: transform, opacity;
+}
+.tab-pane{
+    opacity: 1;
+    transform: translateY(30px);
+    transition: all 0.3s ease-out;
+
+}
+.opcoes-curso{
+    transition: all 0.4s ease-in-out;
+    opacity: 1;
+    transform: translateY(0)
+}
+.titulo{
+    color: var(--cor_primeira) !important;
+}
+.destaque-text{
+    color: var(--cor_segundario);
+}
+#sobre .card-group{
+    display: flex;
+    gap: 2rem;
+    padding: 1rem;
+    align-items: flex-start;
+}
+#sobre .card{
+    position: relative;
+    width: 300px;
+    height: auto;
+    aspect-ratio: 3/4;
+    overflow: hidden;
+    transition: transform 0.5s ease, filter 0.3s ease;
+}
+#sobre .card-group:hover .card{
+    filter: blur(4px);
+    opacity: 0.6;
+}
+#sobre .card-group:hover .card:hover{
+    filter: blur(0);
+    opacity: 1;
+    transform: scale(1.02);
+}
+#sobre .infor-infrestrutura{
+    opacity: 0;
+    position: absolute;
+    transition: opcity 0.5s ease;
+    bottom: 0;
+    width: 100%;
+    transition: opacity 0.5s ease, trandform 0.5s ease;
+    padding: 0.8rem;
+    color: white;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8)) ;
+}
+#sobre .card:hover .infor-infrestrutura{
+    opacity: 1;
+}
+
+#sobre .card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.sombra-clara{
+    box-shadow: 0px 4px 15px var(--cor_clara_primaria) ;
+}
+.equipe-ep{
+    background-color: var(--cor_clara_primaria);
+}
+
+.num-equipe{
+    color: var(--cor_primaria_escura);
+}
+.equipe-total{
+    background-color: var(--cor_clara_segundario);
+}
+.fundo-resultado{
+    background-color: var(--cor_clara_segundario);
+}
+#processo-seletivo{
+    padding-bottom: 0 !important;
+}
+.table-scroll{
+    overflow-y: auto;
+    overflow-x: hidden;
+    max-height: 20rem;
+    border-bottom: 1px solid var(--cor_clara_primaria);
+}
+.table-dados{
+    background-color: var(--cor_primaria_escura) !important;
+    position: sticky;
+    top: 0;
+}
+#processo-seletivo .card{
+    height: auto;
+    min-height: 0 !important;
+    display: flex;
+    flex-direction: column;
+}
+#processo-seletivo .card-body{
+    flex: 0 1 auto !important;
+    padding: 0%;
+
+}
+.footer-final {
+    background-color: var(--cor_segundario) !important;
+}

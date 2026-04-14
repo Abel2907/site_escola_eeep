@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&display=swap" rel="stylesheet">
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="progressbar.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/parallax.js/1.4.2/parallax.min.js"></script>
+    <script src="script.js"></script>
+    <title>eeepLuciaBaltazar.com.br</title>
+    <link rel="icon" type="image/x-icon"  href="logoeeep.png" >
+</head>
+<body>
+    <header>
+        <div class="container" id="nav-container">
+            <nav class="navbar navbar-expand-lg fixed-top">
+                        <span class="navbar-brand mb-0 h1">
+                            <img src="logoeeep.png" alt="logo" id="idLogo" width="auto" height="85">
+                        </span>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#Navbaroffcanvas" aria-controls="Navbaroffcanvas" aria-expanded="false" aria-label="Abrir menu">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="offcanvas offcanvas-end" tabindex="-1" id="Navbaroffcanvas">
+                            <div class="offcanvas-header">
+                                <h4 class="offcanvas-title">Menu opções</h4>
+                                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="fecha menu"></button>
+                            </div>
+                        <div class="offcanvas-body">
+                            <ul class="navbar-nav nav-underline justify-content-end flex-grow-1">
+                                <li class="nav-item"><a href="#inicio" class="nav-link nav-link-navbar">Inicio</a></li>
+                                <li class="nav-item"><a href="#cursos" class="nav-link nav-link-navbar">Cursos</a></li>   
+                                <li class="nav-item"><a href="#sobre" class="nav-link nav-link-navbar">Sobre</a></li>
+                                <li class="nav-item"><a href="#nosso-resultados" class="nav-link nav-link-navbar">Resultados</a></li>
+                                <li class="nav-item"><a href="#processo-seletivo" class="nav-link nav-link-navbar">Processo Seletivo</a></li>
+                            </ul>
+                        </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section id="inicio" class="video-hero min-vh-100 d-flex align-items-center">
+            <video autoplay muted loop playsinline class="video-bg">
+                <source src="video_escola_eeep.mp4" type="video/mp4">
+                seu navegador não suporta videos
+            </video>
+            <div class="video-overlay"></div>
+                <div class="container text-center position-relative text-white">
+                <h1 class="display-5 mb-3 ">EEEP Lúcia Baltazar Costa</h1>
+                <p class="lead ">formando profissionais de excelência há mais de 4 anos</p>
+                <a class="btn btn-outline-dark" href="#cursos">Conheça Nossos Cursos</a>
+            </div>
+        </section>
+
+
+        <section id="cursos">
+            <div class="container cursos-container">
+                <div class="opcoes-curso" id="id-menu-curso">
+                    <h1 class="display-3 text-center">Guia de Carreira</h1>
+                    <div class="nav nav-pills flex-nowrap overflow-auto gap-3" role="tablist" id="curso-tab"> 
+                        <div id="dds" class="nav-item d-flex flex-column align-items-center">
+                            <img src="desenvolvimento de sistemas.png" alt="" class="img-fluid rounded-3 shadow-sm w-100 img-padronizado-curso">
+                            <button class="nav-link btn-sobre w-100" id="btn-dds" data-bs-toggle="pill" data-bs-target="#curso-dds" role="tab" type="button">sobre dds</button>
+                        </div>
+                        <div id="adm" class="nav-item d-flex flex-column align-items-center">
+                            <img src="administração.png" alt="" class="img-fluid rounded-3 shadow-sm w-100 img-padronizado-curso">
+                            <button class="nav-link btn-sobre w-100" id="btn-adm" data-bs-toggle="pill" data-bs-target="#curso-adm" role="tab" type="button">sobre adm</button>
+                        </div>
+                        <div id="masso" class="nav-item d-flex flex-column align-items-center">
+                            <img src="massoterapia.png" alt="" class="img-fluid rounded-3 shadow-sm w-100 img-padronizado-curso">
+                            <button class="nav-link btn-sobre w-100" id="btn-masso" data-bs-toggle="pill" data-bs-target="#curso-masso" role="tab"type="button">sobre masso</button>
+                        </div>
+                        <div id="edf" class="nav-item d-flex flex-column align-items-center">
+                            <img src="edificações.png" alt="" class="img-fluid rounded-3 shadow-sm w-100 img-padronizado-curso">
+                            <button class="nav-link btn-sobre w-100" id="btn-edf" data-bs-toggle="pill" data-bs-target="#curso-edf" role="tab"type="button">sobre edf</button>
+                        </div>
+                    </div>
+                </div>
+                   <div class="tab-content">
+                        <!-- curso desevolvimento de sistemas, informações -->
+                        <div class="tab-pane fade show" id="curso-dds" role="tabpanel">
+                            <h3 class="display-4">Desenvolvimento de Sistemas</h3>
+                            <p class="lead text-start text-muted text-justify m-3">O curso de Desenvolvimento de Sistemas foca na criação, análise e manutenção de softwares e aplicativos. É a escolha ideal para quem quer entender como a tecnologia funciona "por baixo do capô" e deseja construir soluções digitais para problemas reais</p>
+                            <button class="btn btn-outline-dark" data-bs-toggle="collapse" data-bs-target="#ddsdiciplina1ano">ver disciplinas do 1° ano</button>
+                            <div class="collapse mt-3" id="ddsdiciplina1ano">
+                                <div class="card card-body">
+                                    <ul>
+                                        <li class="mb-2">Informática Básica</li>
+                                        <li class="mb-2">Lógica de Progranação</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <button class="btn btn-outline-dark" data-bs-toggle="collapse" data-bs-target="#ddsdiciplina2ano">ver disciplinas do 2° ano</button>
+                            <div class="collapse mt-3" id="ddsdiciplina2ano">
+                                <div class="card card-body">
+                                    <ul>
+                                        <li class="mb-2">Programação Orientada a Objetos</li>
+                                        <li class="mb-2">Progranação Web</li>
+                                        <li class="mb-2">Banco de Dados</li>
+                                        <li class="mb-2">Analise de Sitemas</li>
+                                        <li class="mb-2">Designer</li>
+                                        <li class="mb-2">Redes de comutadores</li>
+                                        <li class="mb-2">Sistemas Embarcados</li>
+                                        <li class="mb-2">Gestão de startup</li>
+                                        <li class="mb-2">Cyber segurança</li>
+                                    </ul>
+
+                                </div>
+                            </div>
+                            <button class="btn btn-outline-dark" data-bs-toggle="collapse" data-bs-target="#ddsdiciplina3ano">ver disciplinas do 3° ano</button>
+                            <div class="collapse mt-3" id="ddsdiciplina3ano">
+                                <div class="card card-body">
+                                    <ul>
+                                        <li class="mb-2">Programação mobile</li>
+                                        <li class="mb-2">Gestão estartup</li>
+                                        <li class="mb-2">Estágio</li>
+                                    </ul>
+
+                                </div>
+                            </div>
+                        </div>
+                        <!-- cursos administração, informaçẽos -->
+                        <div class="tab-pane fade show" id="curso-adm" role="tabpanel">
+                            <h3 class="display-4">Administração</h3>
+                            <p class="lead text-start text-muted text-justify m-3">O curso de Administração prepara o aluno para gerenciar recursos, pessoas e processos dentro de uma organização. É uma área versátil que ensina a planejar, organizar, dirigir e controlar as atividades de uma empresa para atingir seus objetivos de forma eficiente.</p>
+                            <button class="btn btn-outline-dark" data-bs-toggle="collapse" data-bs-target="#admdiciplina1ano">ver disciplinas do 1° ano</button>
+                            <div class="collapse mt-3" id="admdiciplina1ano">
+                                <div class="card card-body">
+                                    <ul>
+                                        <li class="mb-2">Teoria Geral da Administração</li>
+                                        <li class="mb-2">Gestão de Documentos</li>
+                                        <li class="mb-2">Cálculos Financeiros Básicos</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <button class="btn btn-outline-dark" data-bs-toggle="collapse" data-bs-target="#admdiciplina2ano">ver disciplinas do 2° ano</button>
+                            <div class="collapse mt-3" id="admdiciplina2ano">
+                                <div class="card card-body">
+                                    <ul>
+                                        <li class="mb-2">Marketing e Vendas</li>
+                                        <li class="mb-2">Contabilidade Geral</li>
+                                        <li class="mb-2">Legislação Empresarial</li>
+                                        <li class="mb-2">Gestão de Pessoas</li>
+                                        <li class="mb-2">Comportamento Organizacional</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <button class="btn btn-outline-dark" data-bs-toggle="collapse" data-bs-target="#admdiciplina3ano">ver disciplinas do 3° ano</button>
+                            <div class="collapse mt-3" id="admdiciplina3ano">
+                                <div class="card card-body">
+                                    <ul>
+                                        <li class="mb-2">Logística e Cadeia de Suprimentos</li>
+                                        <li class="mb-2">Gestão Financeira Avançada</li>
+                                        <li class="mb-2">Empreendedorismo</li>
+                                        <li class="mb-2">Estágio</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- curso massoterapia, informações -->
+                        <div class="tab-pane fade show" id="curso-masso" role="tabpanel">
+                            <h3 class="display-4">Massoterapia</h3>
+                            <p class="lead text-start text-muted text-justify m-3">O curso de Massoterapia é uma formação técnica ou profissionalizante voltada para o uso de manobras manuais com o objetivo de promover saúde, bem-estar e recuperação física. É uma excelente escolha para quem busca uma carreira na área da saúde.</p>
+                            <button class="btn btn-outline-dark" data-bs-toggle="collapse" data-bs-target="#massodiciplina1ano">ver disciplinas do 1° ano</button>
+                            <div class="collapse mt-3" id="massodiciplina1ano">
+                                <div class="card card-body">
+                                    <ul>
+                                        <li class="mb-2">Biossegurança</li>
+                                        <li class="mb-2">Fundamentos da Massoterapia</li>
+                                        <li class="mb-2">Ética e saúde pública</li>
+                                    </ul>
+
+                                </div>
+                            </div>
+                            <button class="btn btn-outline-dark" data-bs-toggle="collapse" data-bs-target="#massodiciplina2ano">ver disciplinas do 2° ano</button>
+                            <div class="collapse mt-3" id="massodiciplina2ano">
+                                <div class="card card-body">
+                                    <ul>
+                                        <li class="mb-2">Primeiros Socorros</li>
+                                        <li class="mb-2">Anatomia e Fisiologia</li>
+                                        <li class="mb-2">Cinesiologia</li>
+                                        <li class="mb-2">Drenagem Linfática Manual</li>
+                                        <li class="mb-2">Fisiopatologia Básica</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <button class="btn btn-outline-dark" data-bs-toggle="collapse" data-bs-target="#massodiciplina3ano">ver disciplinas do 3° ano</button>
+                            <div class="collapse mt-3" id="massodiciplina3ano">
+                                <div class="card card-body">
+                                    <ul>
+                                        <li class="mb-2">Massagem Desportiva</li>
+                                        <li class="mb-2">Terapias Orientais</li>
+                                        <li class="mb-2">Terapias com Ventosa</li>
+                                        <li class="mb-2">Estágio</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- curso edificações, informações -->
+                        <div class="tab-pane fade show" id="curso-edf" role="tabpanel">
+                            <h3 class="display-4">Edificações</h3>
+                            <p class="lead text-start text-muted text-justify m-3">O curso de edificações é focado em planejar, desenhar e tirar do papel projetos de construção civil, como casas e prédios. È puro raciocínio lógico e cálculo. Se você não tem afinidade com exatas, o curso pode ser bem difícil.</p>
+                            <button class="btn btn-outline-dark" data-bs-toggle="collapse" data-bs-target="#edfdiciplina1ano">ver disciplinas do 1° ano</button>
+                            <div class="collapse mt-3" id="edfdiciplina1ano">
+                                <div class="card card-body">
+                                    <ul>
+                                        <li class="mb-2">Desenho Técnico</li>
+                                        <li class="mb-2">Materiais de Construção</li>
+                                        <li class="mb-2">Segurança do Trabalho</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <button class="btn btn-outline-dark" data-bs-toggle="collapse" data-bs-target="#edfdiciplina2ano">ver disciplinas do 2° ano</button>
+                            <div class="collapse mt-3" id="edfdiciplina2ano">
+                                <div class="card card-body">
+                                    <ul>
+                                        <li class="mb-2">Resistência dos Materiais</li>
+                                        <li class="mb-2">Instalações Hidrossanitárias</li>
+                                        <li class="mb-2">Instalações Elétricas</li>
+                                        <li class="mb-2">Mecânica dos Solos</li>
+                                        <li class="mb-2">Desenho Auxiliado por Computador (AutoCAD)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <button class="btn btn-outline-dark" data-bs-toggle="collapse" data-bs-target="#edfdiciplina3ano">ver disciplinas do 3° ano</button>
+                            <div class="collapse mt-3" id="edfdiciplina3ano">
+                                <div class="card card-body">
+                                    <ul>
+                                        <li class="mb-2">Orçamento e Planejamento</li>
+                                        <li class="mb-2">Legislação e Normas Técnicas</li>
+                                        <li class="mb-2">Projetos Estruturais (Física Aplicada)</li>
+                                        <li class="mb-2">Estágio</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                   </div>
+                </div>
+            </div>
+        </section>
+        <section id="diferencial" class="container text-center">
+            <h1 class="lead display-1 titulo">Por Que Nos Escolher?</h1>
+            <p class="lead text-justify text-start m-3 pd-3 text-muted">Cultura de Alta Performance: Orientamos nossos alunos à busca constante pelo aperfeiçoamento. O desempenho em competições e avaliações externas é o reflexo de um ensino pautado no rigor e na dedicação integral. 
+                <span class="fw-bold destaque-text">Explore nossa página 'Sobre a Escola' e descubra, por si só, a infraestrutura moderna e a cultura de excelência que cultivamos diariamente para transformar o futuro de nossos jovens.</span> 
+            </p>
+        </section>
+        <section id="sobre" class="container">
+            <h1 class="lead display-3 text-muted">Sobre Nossa Escola</h1>
+            <div id="infraestrutura" class="container mb-5">
+                <h3 class="text-muted text-start display-6">Nossa Infraestrutura</h3>
+                <div class="card-group">
+                    <div class="card">
+                        <img src="biblioteca.jpg" alt="biblioteca">
+                        <div class="infor-infrestrutura">
+                            <h5>Biblioteca</h5>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="auditorio.png" alt="auditorio">
+                        <div class="infor-infrestrutura">
+                            <h5>Auditorio</h5>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="laboratorio.jpg" alt="laboratorio">
+                        <div class="infor-infrestrutura">
+                            <h5>Laboratório</h5>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="quadra.jpg" alt="laboratorio">
+                        <div class="infor-infrestrutura">
+                            <h5>Quadra</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="historia" class="container sombra-clara p-4 rounded-3 mb-5">
+                <h3 class="text-muted text-start display-6"><i class="fa-solid fa-clock-rotate-left"></i> Nossa História</h3>
+                <p class="m-0 text-muted text-start text-justify">Fundada com o propósito de transformar vidas através da educação profissional, a EEEP Lúcia Baltazar Costa celebrou, em 24 de março de 2026, quatro anos de uma trajetória marcada pela excelência e pelo compromisso com a formação integral em Limoeiro do Norte. Ao longo desse período, consolidamos nossa identidade como uma instituição de Alto Padrão de Qualidade, sendo reconhecida pela SEDUC-CE com o prestigioso Selo Ouro de Equidade Educacional — um reflexo do nosso empenho em garantir aprendizagem real e igualdade de oportunidades para todos os estudantes, com base em indicadores de proficiência e inclusão. Com uma comunidade acadêmica vibrante, composta pelos cursos de Administração, Desenvolvimento de Sistemas, Edificações e Massoterapia, seguimos construindo uma história de parcerias e conquistas, reafirmando diariamente nossa missão de oferecer uma educação pública de qualidade que orgulha nossa região.</p>
+            </div>
+            <div class="container sombra-clara p-4 rounded-3 mb-5">
+                <h3 class="text-muted text-start display-6"><i class="fa-solid fa-users"></i> Nossa Equipe</h3>
+                <div class="row g-3">
+                    <div class="col-6 ">
+                        <div class="equipe-ep rounded-3 text-white p-2 d-flex align-items-center gap-3 justify-content-between">
+                            <p class="m-0">Professores</p>
+                            <p class="display-6 m-0 fw-bold num-equipe ">25</p>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="equipe-ep  rounded-3 text-white p-2 d-flex align-items-center gap-3 justify-content-between">
+                            <p class="m-0">Coordenadores</p>
+                            <p class="display-6 m-0 fw-bold num-equipe ">3</p>
+                        </div>
+                    </div>
+                    <div class="col-6 ">
+                        <div class="equipe-ep rounded-3 text-white p-2 d-flex align-items-center gap-3 justify-content-between">
+                            <p class="m-0">Funcionários Administrativo</p>
+                            <p class="display-6 m-0 fw-bold num-equipe">10</p>
+                        </div>
+                    </div>
+                    <div class="col-6 ">
+                        <div class="equipe-ep rounded-3 text-white p-2 d-flex align-items-center gap-3 justify-content-between">
+                            <p class="m-0">Funcionários Auxiliares</p>
+                            <p class="display-6 m-0 fw-bold num-equipe">10</p>
+                        </div> 
+                    </div>
+                    <div class="col-md-12">
+                        <div class="equipe-total rounded-3 text-center fs-5">
+                            <p class="text-muted p-2">Total de Colaboradores:  53 profissionais dedicados à educação</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                <div class="container sombra-clara rounded-3 p-4 mb-5">
+                    <div class="row g-5">
+                        <h3 class="text-muted text-start display-6"><i class="fa-solid fa-location-dot"></i> Localização e Informações</h3>
+                        <div class="col-12">
+                            <div id="contato" class="text-muted text-start border-start border-5 p-2 d-flex align-items-start flex-column">
+                                <h5>Telefone e E-mail</h5>
+                                <p>(85) 3101-3894 / (88) 3411-8562</p>
+                                <p>eplimoeiro@escola.ce.gov.br</p>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div id="localizacao" class="text-muted text-start border-start border-5 p-2 d-flex align-items-start flex-column">
+                                <h5>Localização</h5>
+                                <p class="">Endereço: Luís Alves de Freitas, Limoeiro do Norte - CE, 62930-000</p>
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4359.276146348607!2d-38.092563579904386!3d-5.127484635037778!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7bbd14820956b35%3A0x6e787b2dfaea3d71!2sEscola%20Estadual%20de%20Educa%C3%A7%C3%A3o%20Profissional%20L%C3%BAcia%20Baltazar%20Costa!5e0!3m2!1spt-BR!2sbr!4v1775997102743!5m2!1spt-BR!2sbr" width="160" height="145" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                                </iframe>
+                            </div>
+                        </div>
+                        <div id="horarios-escolar" class="col-12">
+                                <button class="btn btn-outline-dark" data-bs-toggle="collapse" data-bs-target="#periodos">Ver os horários escolares</button>
+                                <div class="collapse mt-3" id="periodos">
+                                    <div class="card card-body">
+                                        <h6>Periodo da Manhã</h6>
+                                        <ul>
+                                            <li class="mb-2">aula de 7:20 até 9:00</li>
+                                            <li class="mb-2">intervalo do lanche de 9:00 até 9:20</li>
+                                            <li class="mb-2">aula de 9:20 até 11:50</li>
+                                        </ul>
+                                        <h6>Periodo da Tarde</h6>
+                                        <ul>
+                                            <li class="mb-2">almoço de 11:50 até 13:20</li>
+                                            <li class="mb-2">aula de 13:20 até 15:00</li>
+                                            <li class="mb-2">intervalo do lanche de 15:00 até 15:20</li>
+                                            <li class="mb-2">aula de 15:20 até 17:00</li>
+                                        </ul>
+
+                                    </div>
+                                </div>
+                        </div>
+                        <div class="col-12">
+                            <div id="avaliacoes-google"  class="">
+                                <h5>Avaliações no Google</h5>
+                                <img src="avaliacao - Editado.png" alt="avaliações 5 estrelas da escola" class="img-fluid img-thumbnail">  
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+        <section id="nosso-resultados">
+            <h1 class=" text-center display-1 titulo">Nossos Resultados</h1>
+            <p class="text-center text-muted display-6">Excelência comprovada em números</p>
+            <div class="container d-flex gap-3 mb-5 flex-wrap justify-content-center">
+                <div class="fundo-resultado rounded-3 p-4 text-center">
+                    <i class="fa-solid fa-2xl fa-users"></i>
+                    <h4 class=" display-5 fw-bold">466</h4>
+                    <h6 class="fs-5">Alunos Matriculados</h6>
+                    <p class="text-muted">Distribuídos nos 4 cursos técnicos</p>
+                </div>
+                <div class="fundo-resultado rounded-3 p-4 text-center">
+                    <i class="fa-solid fa-2xl fa-chart-line"></i>
+                    <h4 class=" display-5 fw-bold">650</h4>
+                    <h6 class="fs-5">Nota ENEM (média)</h6>
+                    <p class="text-muted">Acima da média estadual (546)</p>
+                </div>
+                <div class="fundo-resultado rounded-3 p-4 text-center">
+                    <i class="fa-solid fa-2xl fa-graduation-cap""></i>
+                    <h4 class="display-5 fw-bold">75%</h4>
+                    <h6 class="fs-5">Aprovação em Universidades</h6>
+                    <p class="text-muted">Dos formandos em 2025</p>
+                </div>
+            </div>
+        </section>
+        <section id="processo-seletivo"  class="container-fluid mb-0">
+            <div class="card shadow-sm w-100 ">
+                <div class="card-header">
+                    <h3 class="text-muted display-3 text-center">Lista de Aprovados</h3>
+                    <div class="border-start border-5 p-2 text-muted d-flex flex-column align-items-start">
+                        <p class="text-muted fs-5">Parabéns aos aprovados! A matrícula deve ser realizada até 20 de dezembro de 2025.</p>
+                    </div>
+                    <div class="row g-3 mt-3">
+                        <div class="col-md-6">
+                            <input type="text" id="filtroNome" class="form-control" placeholder="Buscar por nome...">
+                        </div>
+                        <div class="col-md-6">
+                            <select id="filtroCurso" class="form-select">
+                                <option value="">Todos os Cursos</option>
+                                <option value="DDS">DDS</option>
+                                <option value="ADM">ADM</option>
+                                <option value="EDF">EDF</option>
+                                <option value="MASSO">MASSO</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-body p-0"> 
+                    <div class="table-responsive table-scroll">
+                        <table id="tabelaAprovados" class="table table-hover table-striped w-100 mb-0 ">
+                            <thead class="table-dados">
+                                <tr>
+                                    <th>Nome</th>
+                                    <th>Curso</th>
+                                    <th>Média</th>
+                                    <th>Tipo de Incrição</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Sophia Rodrigues de Amorim</td>
+                                    <td>MASSO</td>
+                                    <td>8,3</td>
+                                    <td>Ampla Concorrência de Bairro</td>
+                                </tr>
+                                <tr>
+                                    <td>Felipe Moura Salgados de Sousa</td>
+                                    <td>EDF</td>
+                                    <td>7.8</td>
+                                    <td>Privada</td>
+                                </tr>
+                                <tr>
+                                    <td>Maria Luana Fiminios Braga</td>
+                                    <td>MASSO</td>
+                                    <td>8.5</td>
+                                    <td>PCD</td>
+                                </tr>
+                                <tr>
+                                    <td>Jiovana Maria de Chargas Farias</td>
+                                    <td>ADM</td>
+                                    <td>8.6</td>
+                                    <td>Privada</td>
+                                </tr>
+                                <tr>
+                                    <td>Abel Maia Sousa</td>
+                                    <td>DDS</td>
+                                    <td>9</td>
+                                    <td>Ampla Concorrência</td>
+                                </tr>
+                                <tr>
+                                    <td>Samuel Jesus Oliveira Sousa</td>
+                                    <td>DDS</td>
+                                    <td>8.7</td>
+                                    <td>Ampla Concorrência</td>
+                                </tr>
+                                <tr>
+                                    <td>Ana Beatriz de Frangos Oliveira</td>
+                                    <td>EDF</td>
+                                    <td>8.9</td>
+                                    <td>Privada</td>
+                                </tr>
+                                <tr>
+                                    <td>Lucas Gabriel Mendes</td>
+                                    <td>EDF</td>
+                                    <td>8.9</td>
+                                    <td>Privada</td>
+                                </tr>
+                                <tr>
+                                    <td>Carla Patrícia Reis</td>
+                                    <td>DDS</td>
+                                    <td>8.4</td>
+                                    <td>Ampla Concorrência</td>
+                                </tr>
+                                <tr>
+                                    <td>Bruno Vaz de Mello</td>
+                                    <td>ADM</td>
+                                    <td>9.2</td>
+                                    <td>Ampla Concorrência de Bairro</td>
+                                </tr>
+                                <tr>
+                                    <td>Mariana Luzia de Souza Costa</td>
+                                    <td>MASSO</td>
+                                    <td>9.2</td>
+                                    <td>Ampla Concorrência</td>
+                                </tr>
+                                <tr>
+                                    <td>Gustavo Henrique de Paiva</td>
+                                    <td>DDS</td>
+                                    <td>8.1</td>
+                                    <td>Privada de Bairro</td>
+                                </tr>
+                                <tr>
+                                    <td>Patrícia de Alencar Barros</td>
+                                    <td>ADM</td>
+                                    <td>7.9</td>
+                                    <td>Privada</td>
+                                </tr>
+                                <tr>
+                                    <td>Igor Cavalcante Bezerra</td>
+                                    <td>EDF</td>
+                                    <td>8.4</td>
+                                    <td>Ampla Concorrência de Bairro</td>
+                                </tr>
+                                <tr>
+                                    <td>Rafaela Mota Figueiredo</td>
+                                    <td>MASSO</td>
+                                    <td>9.0</td>
+                                    <td>PCD</td>
+                                </tr>
+                                <tr>
+                                    <td>Thiago Sales de Oliveira</td>
+                                    <td>DDS</td>
+                                    <td>8.8</td>
+                                    <td>Ampla Concorrência</td>
+                                </tr>
+                                <tr>
+                                    <td>Viviane Martins da Rocha</td>
+                                    <td>ADM</td>
+                                    <td>8.3</td>
+                                    <td>Privada</td>
+                                </tr>
+                                <tr>
+                                    <td>Fernando Lira de Pontes</td>
+                                    <td>EDF</td>
+                                    <td>7.6</td>
+                                    <td>Ampla Concorrência de Bairro</td>
+                                </tr>
+                                <tr>
+                                    <td>Sabrina Fontenele Castro</td>
+                                    <td>MASSO</td>
+                                    <td>8.7</td>
+                                    <td>Privada</td>
+                                </tr>
+                                <tr>
+                                    <td>João Pedro Holanda Silva</td>
+                                    <td>DDS</td>
+                                    <td>9.5</td>
+                                    <td>Ampla Concorrência</td>
+                                </tr>
+                                <tr>
+                                    <td>Larissa Lima de Almeida</td>
+                                    <td>EDF</td>
+                                    <td>8.0</td>
+                                    <td>PCD</td>
+                                </tr>
+                                <tr>
+                                    <td>Vitor Hugo Meireles</td>
+                                    <td>ADM</td>
+                                    <td>8.4</td>
+                                    <td>Ampla Concorrência de Bairro</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <form id="form-incricao">
+                <div class="row g-4">
+                    <h4 class="text-muted display-2 mt-5">Dados do aluno</h4>
+                    <div class="col-12">
+                        <div class="form-floating">
+                            <input type="text" class="form-control" id="nome" placeholder="">
+                            <label for="nome"  class="form-label">nome</label>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="form-floating">
+                            <input type="text" class="form-control" id="CPF" placeholder="">
+                            <label for="CPF" class="form-label">cpf</label>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="form-floating">
+                            <input type="date" class="form-control" id="data-nascimento" placeholder="">
+                            <label for="data-nascimento" class="form-label">data </label>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div>
+                            <label for="tipo_incricao" class="form-label">Tipo Incricao</label>
+                            <select id="tipo_incricao" class="form-select">
+                                <option value="ampla_concorrencia">Ampla Concorrência</option>
+                                <option value="ampla_concorrencia_bairro">Ampla Concorrência de Bairro</option>
+                                <option value="privada">Privada</option>
+                                <option value="privada_bairro">Privada de bairro</option>
+                                <option value="PCD">PDC</option>
+                            </select>
+                        </div>
+                    </div>
+                    <h6 class="text-muted fs-5">Escolha Curso Técnico!!!</h6>
+                    <div class="col-12">
+                        <div>
+                            <select id="id-curso-form" class="form-select">
+                                <option value="dds">desevolvimento de Sistemas</option>
+                                <option value="adm">administração</option>
+                                <option value="masso">massoterapia</option>
+                                <option value="edf">edificações</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer class="footer-final p-4 text-center d-flex text-muted">
+        <div class="container">
+            <p class="fs-5">Site escolar. Desenvolvido por Abel Maia Sousa</p>
+        </div>
+    </footer>
+</body>
+<!-- observações alguns dados são ficticios e não conseguir pois não encontrar os dados oficiais -->
